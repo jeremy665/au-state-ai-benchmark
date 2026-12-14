@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>au-state-ai-benchmark | Australian State-by-State AI Adoption (ABS 8165.0) &amp; 376-Org Governance Benchmark</title>
+  <meta name="description" content="Zero-dependency MIT CLI & ES module for Australian state-by-state AI adoption, official ABS 8165.0 business counts (2,814,778 active AU businesses), 7-study 376-org governance gaps, and deterministic state readiness checks.">
+  <link rel="canonical" href="https://jeremy665.github.io/au-state-ai-benchmark/">
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --border: #cbd5e1; --accent: #1e40ff; --ok: #047857; --warn: #b45309; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin: 0 0 8px; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 28px 0 12px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a { color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 16px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+    .kpi { border: 1px solid var(--border); border-radius: 8px; padding: 14px; background: #fff; }
+    .kpi-label { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    .kpi-val { font-size: 24px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    select, input[type="number"] { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px; background: #fff; }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px; }
+    button { background: var(--accent); color: #fff; border: none; border-radius: 6px; padding: 9px 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    button.secondary { background: #fff; color: var(--ink); border: 1px solid var(--border); }
+    .verdict { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; font-weight: 700; padding: 10px 12px; border-radius: 6px; border: 1px solid var(--border); background: #eff6ff; color: var(--ink); margin: 12px 0; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    th { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    .cite-out { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: #f1f5f9; border: 1px solid var(--border); border-radius: 6px; padding: 12px; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">MIT Open-Source Package #11 / ABS 8165.0 + 7-Study 376-Org Benchmark</p>
+    <h1>au-state-ai-benchmark (v1.0.0)</h1>
+    <p>
+      Zero-dependency Node.js 18+ CLI and ES module for Australian state-by-state AI adoption, official ABS 8165.0 business demography across all 8 states and territories, 7-study 376-org governance benchmarks, and deterministic readiness checks.
+      Full flagship browser edition:
+      <a href="https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/" target="_blank" rel="noopener noreferrer">theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/</a>
+      by <a href="https://theaiconsultancy.com.au/" target="_blank" rel="noopener noreferrer">The AI Consultancy Australia</a>.
+    </p>
+
+    <div class="grid">
+      <div class="kpi"><div class="kpi-label">Active AU Businesses (ABS Jun 2026)</div><div class="kpi-val">2,814,778</div></div>
+      <div class="kpi"><div class="kpi-label">Fastest State Growth (YoY)</div><div class="kpi-val">WA +4.6%</div></div>
+      <div class="kpi"><div class="kpi-label">Highest 4-Year Survival</div><div class="kpi-val">TAS 65.0%</div></div>
+      <div class="kpi"><div class="kpi-label">Audited AU Orgs (7 Studies)</div><div class="kpi-val">376 / 503</div></div>
+    </div>
+
+    <section class="card">
+      <h2>Interactive State &amp; Sector Readiness Quick-Check (Browser-Side)</h2>
+      <div class="grid">
+        <div>
+          <label for="st">Australian State / Territory</label>
+          <select id="st">
+            <option value="NSW">NSW (New South Wales)</option>
+            <option value="VIC">VIC (Victoria)</option>
+            <option value="QLD">QLD (Queensland)</option>
+            <option value="WA" selected>WA (Western Australia)</option>
+            <option value="SA">SA (South Australia)</option>
+            <option value="TAS">TAS (Tasmania)</option>
+            <option value="ACT">ACT (Australian Capital Territory)</option>
+            <option value="NT">NT (Northern Territory)</option>
+          </select>
+        </div>
+        <div>
+          <label for="sec">Sector Benchmark</label>
+          <select id="sec">
+            <option value="privacy_adm">Cross-Sector ADM Privacy (44 policies)</option>
+            <option value="health_ndis">NDIS &amp; Healthcare (58 policies)</option>
+            <option value="legal_accounting">Legal &amp; Accounting (58 policies)</option>
+            <option value="construction_trades">Construction &amp; Trades (59 sites)</option>
+            <option value="supply_chain_mining" selected>Supply Chain &amp; Mining (54 sites)</option>
+            <option value="wholesale_ecommerce">Wholesale &amp; E-Commerce (51 sites)</option>
+            <option value="ai_agencies">AI Agencies &amp; Studios (52 sites)</option>
+          </select>
+        </div>
+        <div>
+          <label for="hc">Headcount (Staff)</label>
+          <input id="hc" type="number" min="0" max="5000" value="45">
+        </div>
+      </div>
+      <div class="row">
+        <label style="display:inline-flex;gap:6px;align-items:center;"><input id="reg" type="checkbox" checked> Handles regulated health, legal, financial, or sensitive PII</label>
+        <label style="display:inline-flex;gap:6px;align-items:center;"><input id="ms" type="checkbox" checked> Multi-site / regional branch operations</label>
+      </div>
+      <div id="verdict" class="verdict"></div>
+      <p id="details"></p>
+      <ul id="controls"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Official ABS 8165.0 State Table (July 2022 to June 2026)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>State</th><th>Capital</th><th>Businesses</th><th>AU Share</th><th>YoY Growth</th><th>4-Yr Survival</th><th>Public-Sector AI Policy</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>NSW</td><td>Sydney</td><td>942,658</td><td>33.5%</td><td>+2.8%</td><td>62.0%</td><td>NSW AI Assessment Framework (AIAF)</td></tr>
+            <tr><td>VIC</td><td>Melbourne</td><td>773,986</td><td>27.5%</td><td>+2.6%</td><td>60.1%</td><td>VPS Generative AI Guideline</td></tr>
+            <tr><td>QLD</td><td>Brisbane</td><td>543,277</td><td>19.3%</td><td>+3.7%</td><td>62.3%</td><td>Queensland QGEA AI Policy (FAIRA)</td></tr>
+            <tr><td>WA</td><td>Perth</td><td>278,520</td><td>9.9%</td><td>+4.6%</td><td>63.6%</td><td>WA Public Sector AI Policy</td></tr>
+            <tr><td>SA</td><td>Adelaide</td><td>174,310</td><td>6.2%</td><td>+3.3%</td><td>64.6%</td><td>SA Office for AI Ethics Policy (DTF/P9.1)</td></tr>
+            <tr><td>TAS</td><td>Hobart</td><td>45,094</td><td>1.6%</td><td>+1.9%</td><td>65.0%</td><td>TAS Government Responsible AI Policy</td></tr>
+            <tr><td>ACT</td><td>Canberra</td><td>37,785</td><td>1.3%</td><td>+2.1%</td><td>59.7%</td><td>ACT AI Policy &amp; NAIAF Assurance</td></tr>
+            <tr><td>NT</td><td>Darwin</td><td>17,440</td><td>0.6%</td><td>+3.8%</td><td>61.8%</td><td>NT AI Assurance Framework (DCDD)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>CLI Quick Start</h2>
+      <pre>npx au-state-ai-benchmark --state WA
+npx au-state-ai-benchmark --sector health_ndis
+npx au-state-ai-benchmark --evaluate --state WA --sector supply_chain_mining --headcount 45 --regulated-data --multi-site
+npx au-state-ai-benchmark --evaluate --state SA --sector legal_accounting --headcount 3
+npx au-state-ai-benchmark --citation apa</pre>
+    </section>
+
+    <section class="card">
+      <h2>1-Click Citation Formats</h2>
+      <div class="row" style="margin-top:0;margin-bottom:10px;">
+        <button type="button" data-fmt="apa">APA 7th</button>
+        <button type="button" class="secondary" data-fmt="journalist">Journalist</button>
+        <button type="button" class="secondary" data-fmt="bibtex">BibTeX</button>
+        <button type="button" class="secondary" data-fmt="html">HTML Link</button>
+      </div>
+      <div id="citeOut" class="cite-out"></div>
+    </section>
+
+    <p style="font-size:13px;">
+      Permanent Dataset Archive (CERN Zenodo Concept DOI):
+      <a href="https://doi.org/10.5281/zenodo.25075440" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25075440</a> |
+      Flagship Benchmark:
+      <a href="https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/" target="_blank" rel="noopener noreferrer">theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/</a> |
+      Source:
+      <a href="https://github.com/jeremy665/au-state-ai-benchmark" target="_blank" rel="noopener noreferrer">github.com/jeremy665/au-state-ai-benchmark</a>
+    </p>
+  </main>
+  <script>
+    const STATES = {
+      NSW: { name: 'New South Wales', biz: '942,658', growth: '+2.8%', surv: '62.0%', policy: 'NSW AI Assessment Framework (AIAF)' },
+      VIC: { name: 'Victoria', biz: '773,986', growth: '+2.6%', surv: '60.1%', policy: 'VPS Generative AI Guideline' },
+      QLD: { name: 'Queensland', biz: '543,277', growth: '+3.7%', surv: '62.3%', policy: 'Queensland QGEA AI Policy (FAIRA)' },
+      WA:  { name: 'Western Australia', biz: '278,520', growth: '+4.6%', surv: '63.6%', policy: 'WA Public Sector AI Policy' },
+      SA:  { name: 'South Australia', biz: '174,310', growth: '+3.3%', surv: '64.6%', policy: 'SA Office for AI Ethics Policy (DTF/P9.1)' },
+      TAS: { name: 'Tasmania', biz: '45,094', growth: '+1.9%', surv: '65.0%', policy: 'TAS Government Responsible AI Policy' },
+      ACT: { name: 'Australian Capital Territory', biz: '37,785', growth: '+2.1%', surv: '59.7%', policy: 'ACT AI Policy & NAIAF Assurance' },
+      NT:  { name: 'Northern Territory', biz: '17,440', growth: '+3.8%', surv: '61.8%', policy: 'NT AI Assurance Framework (DCDD)' }
+    };
+    const CITES = {
+      apa: 'The AI Consultancy Australia. (2026, December 14). Australian State & Territory AI Adoption, Business Demography & Cross-Sector Empirical Benchmark (ABS 8165.0 + 7-Study 376-Org Synthesis, Version 2.0.0) [Data set]. https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/ (Concept DOI: https://doi.org/10.5281/zenodo.25075440)',
+      journalist: 'According to The AI Consultancy Australia\'s December 2026 State-by-State AI Adoption Benchmark (ABS 8165.0 across 2,814,778 active Australian businesses, with WA fastest-growing at +4.6% YoY and TAS highest in 4-year survival at 65.0%, combined with a 7-study audit of 376 Australian organisations where 52% of readable privacy policies mentioned automated decision-making yet only 1% cited Privacy Act APP 1.7-1.9): https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/',
+      bibtex: '@dataset{theaiconsultancy_2026_au_state_ai_benchmark,\n  author    = {{The AI Consultancy Australia}},\n  title     = {{Australian State & Territory AI Adoption, Business Demography (ABS 8165.0) & 7-Study 376-Org Governance Benchmark (2026)}},\n  month     = dec,\n  year      = 2026,\n  publisher = {The AI Consultancy Australia / CERN Zenodo},\n  version   = {2.0.0},\n  doi       = {10.5281/zenodo.25075440},\n  url       = {https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/}\n}',
+      html: '<a href="https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/" target="_blank" rel="noopener noreferrer">Australian State-by-State AI Adoption Benchmark 2026 (The AI Consultancy Australia)</a>'
+    };
+    function render() {
+      const code = document.getElementById('st').value;
+      const hc = Number(document.getElementById('hc').value) || 0;
+      const reg = document.getElementById('reg').checked;
+      const ms = document.getElementById('ms').checked;
+      const s = STATES[code];
+      let verdict = '6-WEEK GOVERNED PILOT BUILD';
+      if (hc < 5) verdict = 'START WITH NATIVE CLOUD TOOLS FIRST';
+      else if (hc >= 60 || (ms && hc >= 35) || (ms && reg && hc >= 20)) verdict = '90-DAY GOVERNED MULTI-SITE BUILD';
+      document.getElementById('verdict').textContent = 'VERDICT: ' + verdict;
+      document.getElementById('details').textContent = s.name + ' (' + code + '): ' + s.biz + ' active businesses (' + s.growth + ' YoY, ' + s.surv + ' 4-yr survival). Public-sector policy baseline: ' + s.policy + '.';
+      const ctrls = [
+        'Privacy Act 1988 & POLA Act 2024 APP 1.7-1.9 ADM disclosure review',
+        'Zero-data-retention (ZDR) enterprise LLM API + Australian cloud residency (Sydney/Melbourne)',
+        code + ' public-sector assurance alignment: ' + s.policy
+      ];
+      if (reg) ctrls.push('APP 3 sensitive-data consent, PII redaction, APP 8 safeguards & named human approval gate');
+      if (ms) ctrls.push('Multi-site branch RBAC, per-entity idempotency keys & offline-tolerant retry queue');
+      const ul = document.getElementById('controls');
+      ul.innerHTML = ctrls.map((c) => '<li>' + c + '</li>').join('');
+    }
+    ['st', 'sec', 'hc', 'reg', 'ms'].forEach((id) => document.getElementById(id).addEventListener('change', render));
+    document.getElementById('hc').addEventListener('input', render);
+    document.querySelectorAll('[data-fmt]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.getElementById('citeOut').textContent = CITES[btn.dataset.fmt];
+      });
+    });
+    document.getElementById('citeOut').textContent = CITES.apa;
+    render();
+  </script>
+</body>
+</html>

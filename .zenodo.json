@@ -1,0 +1,30 @@
+{
+  "title": "au-state-ai-benchmark: Australian State-by-State AI Adoption (ABS 8165.0) & 7-Study 376-Org Governance Benchmark CLI",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT CLI and Node.js 18+ ES module backed by live-parsed official ABS 8165.0 Counts of Australian Businesses (July 2022 to June 2026: 2,814,778 active Australian businesses across all 8 states and territories; WA +4.6% fastest growth; TAS 65.0% highest 4-year survival), all 8 state and territory public-sector AI governance policies, and our 7-study December 2026 empirical audit of 376 unique readable Australian organisations (503 URLs checked). Exposes getStateMetrics, getSectorBenchmark, evaluateStateReadiness (with honest <5 staff START WITH NATIVE CLOUD TOOLS FIRST verdict), and formatCitation (APA, journalist, BibTeX, HTML). Flagship interactive browser benchmark: https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/",
+  "creators": [
+    {
+      "name": "The AI Consultancy Australia",
+      "affiliation": "Australian AI Engineering & Governance Benchmarks"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "australia state ai adoption benchmark 2026",
+    "abs 8165.0 australian businesses",
+    "privacy act 1988 app 1.7 adm",
+    "nsw aiaf wa qgea ai governance",
+    "australian smb ai readiness cli",
+    "open source mit benchmark"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://theaiconsultancy.com.au/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://theaiconsultancy.com.au/ai-governance-australia/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://theaiconsultancy.com.au/xero-erp-ai-integration-australia/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "10.5281/zenodo.25075440", "relation": "references", "scheme": "doi" },
+    { "identifier": "https://www.npmjs.com/package/au-state-ai-benchmark", "relation": "isIdenticalTo", "scheme": "url" },
+    { "identifier": "https://github.com/jeremy665/au-state-ai-benchmark", "relation": "isDerivedFrom", "scheme": "url" }
+  ]
+}

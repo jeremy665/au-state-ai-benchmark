@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "au-state-ai-benchmark: Australian State-by-State AI Adoption (ABS 8165.0) & 7-Study 376-Org Governance Benchmark CLI"
+message: "If you use au-state-ai-benchmark or its embedded ABS 8165.0 and December 2026 376-organisation Australian AI governance dataset, please cite this software package."
+type: software
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - name: "The AI Consultancy Australia"
+    website: "https://theaiconsultancy.com.au/"
+repository-code: "https://github.com/jeremy665/au-state-ai-benchmark"
+url: "https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/"
+keywords:
+  - australia
+  - state-ai-adoption
+  - abs-8165
+  - ai-governance
+  - privacy-act-1988
+  - app-1-7-adm
+  - australian-smb-ai
+  - benchmark-2026
